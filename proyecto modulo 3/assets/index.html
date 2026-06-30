@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="header fondo">
+        <div class="header__logo-container">
+            <img class="header__logo" src="../img/logo.png" alt="logo">
+        </div>
+
+        <nav class="header__nav">
+            <ul class="header__menu">
+                <li class="header__menu-item">Servicios</li>
+                <li class="header__menu-item">Reservar cita online</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+
+        <section class="hero hero--fondo fondo">
+            <div class="hero__content">
+                <h1 class="hero__title">Deja de preocuparte por tu dinero. Empieza a controlarlo.</h1>
+                <h4 class="hero__subtitle">La app que entiende tus finanzas para que tú puedas vivir sin estrés.</h4>
+
+                <button type="button" class="hero__button btn btn-success">Descargar</button>
+            </div>
+
+            <div class="hero__image-container">
+                <img class="hero__image" src="../img/portada.png" alt="">
+            </div>
+        </section>
+
+        <section class="services services--light fondoclaro">
+            <div class="services__content">
+                <h4 class="services__label">Modernidad</h4>
+                <h2 class="services__title">Conecta todas tus cuentas en un solo lugar. Tu banco, tus tarjetas, tus
+                    inversiones. Todo sincronizado en tiempo real</h2>
+                <h4 class="services__description">con Seguridad</h4>
+
+                <button type="button" class="services__button btn btn-success">ver mas</button>
+            </div>
+        </section>
+
+        <section class="service-cards service-cards--light fondoclaro">
+
+            <div class="service-cards__item card mb-3" style="max-width: 540px;">
+                <div class="service-cards__row row g-0">
+                    <div class="service-cards__image-column col-md-4">
+                        <img src="../img/uno.jpg" class="service-cards__image img-fluid rounded-start" alt="...">
+                    </div>
+
+                    <div class="service-cards__content-column col-md-8">
+                        <div class="service-cards__body card-body">
+                            <h5 class="service-cards__title card-title">Uno</h5>
+                            <p class="service-cards__text card-text">
+                                La IA analiza tus patrones de gasto y te dice, en lenguaje humano, dónde puedes mejorar
+                                sin sacrificar tu calidad de vida.
+                            </p>
+                            <p class="service-cards__meta card-text">
+                                <small class="text-body-secondary">siempre hay algo que no vemos los humanos</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-cards__item card mb-3" style="max-width: 540px;">
+                <div class="service-cards__row row g-0">
+                    <div class="service-cards__image-column col-md-4">
+                        <img src="../img/dos.png" class="service-cards__image img-fluid rounded-start" alt="...">
+                    </div>
+
+                    <div class="service-cards__content-column col-md-8">
+                        <div class="service-cards__body card-body">
+                            <h5 class="service-cards__title card-title">Dos</h5>
+                            <p class="service-cards__text card-text">
+                                Establece metas (desde el café diario hasta la casa propia) y observa cómo tu dinero
+                                crece con cada pequeño acierto
+                            </p>
+                            <p class="service-cards__meta card-text">
+                                <small class="text-body-secondary">Herramientas como alertas y notificaciones
+                                    ayudandote</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-cards__item card mb-3" style="max-width: 540px;">
+                <div class="service-cards__row row g-0">
+                    <div class="service-cards__image-column col-md-4">
+                        <img src="../img/control.png" class="service-cards__image img-fluid rounded-start" alt="...">
+                    </div>
+
+                    <div class="service-cards__content-column col-md-8">
+                        <div class="service-cards__body card-body">
+                            <h5 class="service-cards__title card-title">Control total</h5>
+                            <p class="service-cards__text card-text">
+                                No se trata de gastar menos, se trata de gastar mejor. Te damos el superpoder de la
+                                decisión informada.
+                            </p>
+                            <p class="service-cards__meta card-text">
+                                <small class="text-body-secondary"> Siempre estuvo contigo , nosotros te lo
+                                    mostramos</small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="testimonial testimonial--light fondoclaro">
+            <div class="testimonial__header">
+                <h2 class="testimonial__title">Prueba social que revela estas experiencias</h2>
+            </div>
+
+            <div class="testimonial__content">
+
+                <div id="testimonialCarousel" class="testimonial__carousel carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+
+                        <div class="carousel-item active">
+                            <div class="testimonial__slide">
+                                
+                                <h5>El que encontró el control</h5>
+                                <p>“Llegaba fin de mes y siempre me preguntaba: ‘¿En qué me gasté la plata?’. Con esta
+                                    app dejé de hacer ese cálculo mental que siempre me daba ansiedad. Ahora sé
+                                    exactamente cuánto puedo gastar sin culpa. Mi sueldo rinde muy distinto.”
+
+                                    — Matías, 29 años, Ingeniero en TI, Santiago</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="testimonial__slide">
+                                
+                                <h5>La que construyó su libertad</h5>
+                                <p>“Siempre pensé que ahorrar era imposible con mi sueldo. La app me mostró que no se
+                                    trata de ganar más, sino de saber a dónde se va cada peso. En 8 meses junté lo
+                                    suficiente para el pie de mi departamento. Nunca imaginé que ver una barrita verde
+                                    llenarse me haría tan feliz.”
+
+                                    — Valentina, 32 años, Diseñadora Gráfica Freelance, Viña del Mar</p>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="testimonial__slide">
+                                
+                                <h5>El que dejó de estresarse</h5>
+                                <p>“Soy emprendedor y mis finanzas eran un desorden total. Separar lo personal de lo del
+                                    negocio era una pelea constante. La app me ordenó la vida financiera en una semana.
+                                    Ahora duermo tranquilo y hasta empecé a invertir. La mejor decisión que tomé fue
+                                    descargarla.”
+
+                                    — Cristóbal, 41 años, Dueño de Pyme (Gastronomía), Concepción</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="testimonial__items">
+                    <hr>
+                    <button class="testimonial__item testimonial__item--active" data-bs-target="#testimonialCarousel"
+                        data-bs-slide-to="0">
+                        El que encontró el control
+                    </button>
+                    <hr>
+
+                    <button class="testimonial__item" data-bs-target="#testimonialCarousel" data-bs-slide-to="1">
+                        La que construyó su libertad
+                    </button>
+                    <hr>
+
+                    <button class="testimonial__item" data-bs-target="#testimonialCarousel" data-bs-slide-to="2">
+                        El que dejó de estresarse
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="feature-image fondoclaro">
+            <img class="feature-image__img" src="../img/seleccionada.jpg" alt="Imagen destacada">
+        </section>
+
+
+        <section class="benefits benefits--light fondoclaro">
+            <div class="benefits__header">
+                <h2 class="benefits__title">La caja ordenada, la mente tranquila</h2>
+            </div>
+
+            <div class="benefits__intro">
+                <h4 class="benefits__subtitle">Categoriza, ahorra e invierte sin enredos. Todo lo que necesitas para que
+                    la plata te alcance y sobre.</h4>
+            </div>
+        </section>
+        <section class="benefits benefits--light fondoclaro">
+
+            <div class="benefits__card">
+                <div class="benefits__icon">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h5 class="benefits__card-title">Invierte desde $1 con portafolios sugeridos</h5>
+                <p class="benefits__card-text">
+                    Tu dinero dormido merece trabajar para ti. Haz que cada centavo cuente
+                </p>
+            </div>
+
+            <div class="benefits__card">
+                <div class="benefits__icon">
+                    <i class="fa-solid fa-user-group"></i>
+                </div>
+                <h5 class="benefits__card-title">Define un objetivo (viaje, fondo de emergencia, retiro)</h5>
+                <p class="benefits__card-text">
+                    Ver la barra de progreso llenarse es más adictivo que cualquier red social.
+                </p>
+            </div>
+
+            <div class="benefits__card">
+                <div class="benefits__icon">
+                    <i class="fa-solid fa-chart-simple"></i>
+                </div>
+                <h5 class="benefits__card-title">Recibe notificaciones cuando te acerques a tu presupuesto</h5>
+                <p class="benefits__card-text">
+                    Evita el “síndrome del fin de mes” sin tener que mirar la app a cada rato
+                </p>
+            </div>
+
+        </section>
+
+        
+        <section class="dark-feature">
+            <div class="dark-feature__content">
+                <h2 class="dark-feature__title">Y hay más. Mucho más.</h2>
+                <p class="dark-feature__text">
+                    Funciones simples para resultados extraordinarios.
+                </p>
+                <button class="dark-feature__button btn btn-light"> Descubrir más</button>
+            </div>
+
+            <div class="dark-feature__image-container">
+                <img class="dark-feature__image" src="../img/ultima.png" alt="Imagen sección oscura">
+            </div>
+        </section>
+
+        <section class="description description--light fondoclaro">
+            <h2 class="description__title">Tu tranquilidad es lo primero.
+                Sabemos que cada caso es distinto y que pueden surgir dudas.
+                Por eso estamos acá: para escucharte, explicarte y que tomes la mejor decisión sin presiones.</h2>
+            <button type="button" class="description__button btn btn-success">Agendar llamada sin costo</button>
+        </section>
+
+
+    </main>
+
+    <footer class="footer footer--fondo fondo">
+        <div class="footer__brand">
+            <img class="footer__logo" src="../img/logo.png" alt="logo">
+
+            <p class="footer__text">
+                Planifica, ahorra, crece
+            </p>
+        </div>
+
+        <div class="footer__content">
+            <div class="footer__services">
+                <h4 class="footer__services-title">Servicios</h4>
+                <button type="button" class="footer__button btn btn-light">Reservar cita online</button>
+            </div>
+
+           <p class="footer__rights">© 2026 por Fabio Escarate. Todos los derechos reservados.</p
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+        const testimonialCarousel = document.querySelector('#testimonialCarousel');
+        const testimonialItems = document.querySelectorAll('.testimonial__item');
+
+        if (testimonialCarousel) {
+            testimonialCarousel.addEventListener('slid.bs.carousel', function (event) {
+                testimonialItems.forEach((item) => {
+                    item.classList.remove('testimonial__item--active');
+                });
+
+                testimonialItems[event.to].classList.add('testimonial__item--active');
+            });
+        }
+    </script>
+
+
+</body>
+
+</html>

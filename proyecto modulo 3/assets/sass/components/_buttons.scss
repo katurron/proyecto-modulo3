@@ -1,0 +1,16 @@
+.hero__button,
+.services__button,
+.description__button {
+    background-color: #1f5c2e;
+    border: none;
+    border-radius: 22px;
+    padding: 10px 24px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hero__button:hover,
+.services__button:hover,
+.description__button:hover {
+    background-color: #143f20;
+}
